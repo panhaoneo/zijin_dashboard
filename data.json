@@ -1,76 +1,76 @@
 {
   "zijin_a": {
-    "price": 24.9,
-    "change": 0.05,
-    "change_pct": 0.2,
-    "volume": 256452600
+    "price": NaN,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 188196295
   },
   "zijin_h": {
-    "price": 25.28,
-    "change": 0.52,
-    "change_pct": 2.1,
-    "volume": 71839933
+    "price": NaN,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 62027290
   },
   "gold": {
-    "price": 3681.0,
-    "change": 0.0,
-    "change_pct": 0.0,
-    "volume": 48863
+    "price": 3631.6001,
+    "change": -34.2,
+    "change_pct": -0.93,
+    "volume": 115556
   },
   "silver": {
-    "price": 44.21,
-    "change": 0.0,
-    "change_pct": 0.0,
-    "volume": 20322
+    "price": 43.38,
+    "change": 0.462,
+    "change_pct": 1.08,
+    "volume": 38220
   },
   "gdx": {
-    "price": 79.18,
-    "change": 5.29,
-    "change_pct": 7.16,
-    "volume": 33259700
+    "price": 78.66,
+    "change": 0.67,
+    "change_pct": 0.86,
+    "volume": 7236534
   },
   "copper": {
-    "price": 5.6025,
-    "change": 0.0,
-    "change_pct": 0.0,
-    "volume": 14116
+    "price": 5.5935,
+    "change": 0.1315,
+    "change_pct": 2.41,
+    "volume": 29177
   },
   "bhp": {
-    "price": 73.66,
-    "change": 2.89,
-    "change_pct": 4.08,
-    "volume": 2246300
+    "price": 74.355,
+    "change": 1.125,
+    "change_pct": 1.54,
+    "volume": 1534408
   },
   "fcx": {
-    "price": 50.77,
-    "change": 2.22,
-    "change_pct": 4.57,
-    "volume": 9192700
+    "price": 52.48,
+    "change": 1.77,
+    "change_pct": 3.49,
+    "volume": 5881405
   },
   "dxy": {
-    "price": 104.215,
-    "change": 0.0,
-    "change_pct": 0.0,
+    "price": 104.67,
+    "change": 0.28,
+    "change_pct": 0.27,
     "volume": null
   },
   "tnx": {
-    "price": 4.936,
-    "change": 0.088,
-    "change_pct": 1.82,
+    "price": 5.052,
+    "change": 0.129,
+    "change_pct": 2.62,
     "volume": null
   },
   "spx": {
-    "price": 7297.4902,
-    "change": 114.7104,
-    "change_pct": 1.6,
-    "volume": 2936150000
+    "price": 7398.8398,
+    "change": 54.1099,
+    "change_pct": 0.74,
+    "volume": 1087465000
   },
   "vix": {
-    "price": 23.35,
-    "change": -0.46,
-    "change_pct": -1.93,
+    "price": 19.92,
+    "change": -2.04,
+    "change_pct": -9.29,
     "volume": null
   },
   "comex_silver": null,
-  "updated_at": "2026-11-30 17:12 CST"
+  "updated_at": "2026-12-02 00:48 CST"
 }
